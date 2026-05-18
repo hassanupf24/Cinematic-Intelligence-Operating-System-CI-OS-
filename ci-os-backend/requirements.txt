@@ -1,0 +1,31 @@
+# FastAPI Framework
+fastapi==0.103.1
+uvicorn[standard]==0.23.2
+requests==2.31.0
+
+# Database (Offline-First)
+SQLAlchemy==2.0.20
+aiosqlite==0.19.0
+neo4j==5.12.0
+chromadb==0.4.14
+
+# Multi-Agent Framework
+langchain==0.0.310
+langchain-experimental==0.0.24
+langgraph==0.0.10
+openai==0.28.0
+
+# Analytics & Machine Learning (CDC)
+numpy==1.26.0
+scikit-learn==1.3.1
+
+# Computer Vision & Psycho-Aesthetic Extraction
+opencv-python==4.8.1.78
+torch==2.1.0
+transformers==4.34.1
+Pillow==10.0.1
+
+# Settings & Utils
+pydantic==2.3.0
+pydantic-settings==2.0.3
+python-dotenv==1.0.0
